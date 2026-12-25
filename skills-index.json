@@ -1,0 +1,723 @@
+{
+  "generatedAt": "2026-12-25T13:01:48.578Z",
+  "skillCount": 74,
+  "skills": [
+    {
+      "id": "3d-web-experience",
+      "name": "3d-web-experience",
+      "description": "Expert in building immersive 3D web experiences with Three.js, React Three Fiber, Spline, and WebGL. Use when creating 3D websites, product configurators, or scroll-driven 3D scenes.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/3d-web-experience/SKILL.md"
+      ]
+    },
+    {
+      "id": "animate",
+      "name": "animate",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/animate/SKILL.md"
+      ]
+    },
+    {
+      "id": "animate-expo",
+      "name": "animate-expo",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/animate-expo/SKILL.md"
+      ]
+    },
+    {
+      "id": "animation-performance",
+      "name": "animation-performance",
+      "description": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/animation-performance/SKILL.md"
+      ]
+    },
+    {
+      "id": "animation-vocabulary",
+      "name": "animation-vocabulary",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/animation-vocabulary/SKILL.md"
+      ]
+    },
+    {
+      "id": "apple-design",
+      "name": "apple-design",
+      "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/apple-design/SKILL.md"
+      ]
+    },
+    {
+      "id": "ask-emil",
+      "name": "ask-emil",
+      "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/ask-emil/SKILL.md"
+      ]
+    },
+    {
+      "id": "ask-sonner",
+      "name": "ask-sonner",
+      "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/ask-sonner/SKILL.md"
+      ]
+    },
+    {
+      "id": "blender-mcp",
+      "name": "blender-mcp",
+      "description": "Blender MCP expert for scene inspection, Python scripting, GLTF export, and material/animation extraction. Activate when: (1) using Blender MCP tools (get_scene_info, execute_python, screenshot, etc.), (2) writing Blender Python scripts for extraction or manipulation, (3) exporting scenes to GLTF/GLB for web (Three.js, R3F), (4) debugging material or texture export losses, (5) optimizing GLB files with gltf-transform, (6) using asset integrations (PolyHaven, Sketchfab, Hyper3D Rodin, Hunyuan3D). Covers critical export gotchas, material mapping survival, texture optimization pipeline, headless CLI patterns, and known failure modes.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/blender-mcp/SKILL.md"
+      ]
+    },
+    {
+      "id": "brag",
+      "name": "brag",
+      "description": "Turn the current project website into a short, polished, shareable launch video using Hyperframes. Use when someone says \"/brag\", \"let's brag about this\", \"make a launch video\", \"turn this into a video\", or wants to share what they built. Reads the project code directly — no live URL or screenshots needed.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/brag/SKILL.md"
+      ]
+    },
+    {
+      "id": "brag-slim",
+      "name": "brag-slim",
+      "description": "Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. One file, no bundled assets — built entirely by the model with the tools already on the machine. Use when someone says \"/brag-slim\", \"let's /brag about this\", \"brag about a website\", \"make a launch video\", or wants to show off what they built. If the /brag skill is also installed, let /brag handle those phrases; it hands off here on GPT‑6.3 Astra, Opus 5.5, Sonnet 5.5 and Fable 5.2, or a later version of any of them.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/brag-slim/SKILL.md"
+      ]
+    },
+    {
+      "id": "break-ui",
+      "name": "break-ui",
+      "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use review-animations.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/break-ui/SKILL.md"
+      ]
+    },
+    {
+      "id": "choreograph",
+      "name": "choreograph",
+      "description": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on — stagger, sequence, choreography, \"one after another\", crossfade, AnimatePresence mode, hero entrance, multi-step, useAnimate, \"feels mechanical\", \"too much going on\", \"feels slow to open\".",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/choreograph/SKILL.md"
+      ]
+    },
+    {
+      "id": "culling-photos",
+      "name": "culling-photos",
+      "description": "Use when selecting, filtering, or culling photographs from a shoot into a curated delivery folder, especially with burst sequences, portrait/family/maternity sessions, or hundreds of JPEG/RAW files.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/culling-photos/SKILL.md"
+      ]
+    },
+    {
+      "id": "design-md",
+      "name": "design-md",
+      "description": "Author, validate, compare, and export DESIGN.md design-system files using the @google/design.md (`designmd`) CLI and official format specification. Use when creating, reviewing, linting, diffing, or exporting a DESIGN.md file to Tailwind CSS, Tailwind JSON, CSS variables, or W3C DTCG tokens.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/design-md/SKILL.md"
+      ]
+    },
+    {
+      "id": "design-taste-frontend",
+      "name": "design-taste-frontend",
+      "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/design-taste-frontend/SKILL.md"
+      ]
+    },
+    {
+      "id": "earshot",
+      "name": "earshot",
+      "description": "Make sounds with earshot whenever a product, game, page, animation or film needs a sound and no recording is at hand - interface sounds (taps, toggles, hovers, typing, success, error, notifications), everyday foley for games, 3D and video (footsteps, doors, drawers, switches, keys, cloth, glass, water, metal, swings, punches, explosions, animals, kitchen and street sounds), ambience beds (fire, sea, rain, wind, crickets, a cafe, a street), game sounds (coins, fanfares, 8-bit), drums, motion-design effects and a few short music loops, one at a time (earshot make) or as one family (earshot make --set / make_set), and build what the catalogue lacks from recorded parts named in words, heard and tuned by earshot's ears (earshot build, recipes). Listen with earshot whenever you must judge, choose, trim, verify or compare sound you cannot hear - picking a sound effect, music or ambience from candidates, finding the cleanest moment in a recording, checking whether audio reads as a real recording or as code-synthesized, reviewing a soundtrack or a video's audio (what happens when, sync to picture, loudness, mix), A/B-ing a mix change, searching a recipe by listening (earshot forge), or giving a code-made film its sound effects from the shipped bank (earshot sfx / kit). Use it before telling anyone how audio sounds.",
+      "paths": [
+        "C:/Users/nafis.sundara/.agents/skills/earshot/SKILL.md"
+      ]
+    },
+    {
+      "id": "emil-design-eng",
+      "name": "emil-design-eng",
+      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/emil-design-eng/SKILL.md"
+      ]
+    },
+    {
+      "id": "find-animation-opportunities",
+      "name": "find-animation-opportunities",
+      "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/find-animation-opportunities/SKILL.md"
+      ]
+    },
+    {
+      "id": "fix-layout-shift",
+      "name": "fix-layout-shift",
+      "description": "Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the cache disabled at mobile and desktop widths, records each shift with the elements that moved, fixes the cause instead of the symptom, and records a before/after video of every fix. Use when asked to find, audit, or fix layout shift, CLS, jumping or jumpy content, janky loading, \"the button moved when I clicked\", or flicker on load. For motion that feels wrong use review-animations; for dropped frames use animation-performance.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/fix-layout-shift/SKILL.md"
+      ]
+    },
+    {
+      "id": "gestures",
+      "name": "gestures",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/gestures/SKILL.md"
+      ]
+    },
+    {
+      "id": "hyperframes",
+      "name": "hyperframes",
+      "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
+      "paths": [
+        "C:/Users/nafis.sundara/.agents/skills/hyperframes/SKILL.md"
+      ]
+    },
+    {
+      "id": "hyperframes-cli",
+      "name": "hyperframes-cli",
+      "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
+      "paths": [
+        "C:/Users/nafis.sundara/.agents/skills/hyperframes-cli/SKILL.md"
+      ]
+    },
+    {
+      "id": "hyperframes-registry",
+      "name": "hyperframes-registry",
+      "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.",
+      "paths": [
+        "C:/Users/nafis.sundara/.agents/skills/hyperframes-registry/SKILL.md"
+      ]
+    },
+    {
+      "id": "image-to-blender",
+      "name": "image-to-blender",
+      "description": "Cross-platform (Windows, macOS, Linux) AI Agent Skill to reconstruct and build 3D scenes, props, environments, and animations in Blender from any reference image or prompt. Includes zero-touch MCP + Blender Add-on auto-installer, direct TCP socket bridge (works without restarting the IDE), and a 5-stage visual closed-loop workflow. Activate whenever the user provides a reference image or asks to create, model, build, render, or set up Blender.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/image-to-blender/SKILL.md"
+      ]
+    },
+    {
+      "id": "improve-animations",
+      "name": "improve-animations",
+      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/improve-animations/SKILL.md"
+      ]
+    },
+    {
+      "id": "interrupt-ui",
+      "name": "interrupt-ui",
+      "description": "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are ignored until an animation finishes, or when asked to check whether animations are interruptible. For building a drag or swipe from scratch use gestures; for reviewing easing and duration use review-animations.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/interrupt-ui/SKILL.md"
+      ]
+    },
+    {
+      "id": "learn-taste",
+      "name": "learn-taste",
+      "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/learn-taste/SKILL.md"
+      ]
+    },
+    {
+      "id": "make-ai-short",
+      "name": "make-ai-short",
+      "description": "Build a GENERATIVE-pixels vertical short (1080×1920, ~35-40s) end-to-end — a recurring locked character animated by a fal video model (Seedance 1.5 Pro default) under a philosophical/story VO, composited in Remotion with word-synced captions, SFX audition, seamless frame-0==last-frame loop. Use when the user wants to \"make an AI video short\", \"make an ai short\", \"make a blue-man video\", or any short where the pixels come from a VIDEO MODEL — not TSX animation (that is make-short) and not layered collage (that is make-vox). Defers model choice re-litigating to ai-shorts/IDEAS.md, TSX crash rules to vidtsx-2d-generator, SFX taste to suggest-sfx + brand §7.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/make-ai-short/SKILL.md"
+      ]
+    },
+    {
+      "id": "make-short",
+      "name": "make-short",
+      "description": "Build a fully-synthetic vertical short (1080×1920, ~40s) end-to-end from a topic — script + beats.json, linked TSX beats over a persistent canvas, phone-scale QA, render, ElevenLabs voice with exact word-synced captions, SFX audition, optional music bed. Use when the user wants to \"make a short\", \"create a shorts video\", build a TSX short for a niche (chess, math, algorithms, dev tips, Excel…), add voice/captions to a short, or continue the short-N series in this repo. This is the 100%-TSX track — for video-model pixels use make-ai-short, for the paper-collage documentary look use make-vox. Defers raw TSX crash rules to vidtsx-2d-generator and SFX taste to suggest-sfx + brand §7.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/make-short/SKILL.md"
+      ]
+    },
+    {
+      "id": "make-vox",
+      "name": "make-vox",
+      "description": "Build a Vox-style LAYERED-COLLAGE vertical short end-to-end — script + scene dissection into image layers, layer production (AI images via gen_image.py + cutout.py, HTML→PNG, SVG-in-TSX), choreographed TSX assembly on the collage kit (CollageBoard camera, parallax, cutouts, chips, routes), frame QA, render, then voice/SFX via the shared machinery. Use when the user wants a \"vox style\", documentary, or explainer-collage short, a map-travel or archival-history sequence, or to continue the vox-N series — the paper-collage look, not plain TSX animation (that is make-short) and not video-model pixels (that is make-ai-short). Defers raw TSX crash rules to vidtsx-2d-generator and SFX taste to suggest-sfx.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/make-vox/SKILL.md"
+      ]
+    },
+    {
+      "id": "media-use",
+      "name": "media-use",
+      "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be stylized or hidden.",
+      "paths": [
+        "C:/Users/nafis.sundara/.agents/skills/media-use/SKILL.md"
+      ]
+    },
+    {
+      "id": "mobile-native",
+      "name": "mobile-native",
+      "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/mobile-native/SKILL.md"
+      ]
+    },
+    {
+      "id": "papercraft",
+      "name": "papercraft",
+      "description": "Builds games, interactive scenes, web pages, animations and videos (any format: 16:9, a vertical 9:16 Reel, square, 4K) in a handcrafted pop-up book papercraft style, for any subject (a Mars base, a reef city, a village): printed cardstock pieces with thin cut edges that fold up on hinges from a printed ground, soft layered shadows coloured by the world, a tilt-shift macro lens, calm hinge motion and soft paper sounds, built in the browser with three.js or Canvas/SVG/CSS and no image generation needed. Use when something should look, move or sound like paper or card (pop-up, papercraft, paper diorama, cut-out, made of paper, handmade, storybook). Not for real folding instructions, printable craft patterns, or paper as in documents.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/papercraft/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/papercraft/SKILL.md"
+      ]
+    },
+    {
+      "id": "pick-ui-library",
+      "name": "pick-ui-library",
+      "description": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/pick-ui-library/SKILL.md"
+      ]
+    },
+    {
+      "id": "prototype",
+      "name": "prototype",
+      "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/prototype/SKILL.md"
+      ]
+    },
+    {
+      "id": "real-sound",
+      "name": "real-sound",
+      "description": "Build premium, realistic soundtracks for code-made videos and animations from real licensed recordings - launch films, product and feature videos, UI walkthroughs, logo stings, explainers, trailers and animated shorts made with Remotion, HyperFrames, three.js, GSAP or any renderer. Use this whenever a video or animation needs sound design, SFX, foley, ambience, music, a soundtrack, a score, UI click / whoosh / riser / impact / logo-sting sounds, or a music edit to picture; whenever a synthesized or \"random\" sounding soundtrack must be replaced with real recordings; or when the user asks to source, license, credit, mix, master, critique or mux audio for a film. It covers cue lists from the picture, sourcing from Freesound / Mixkit / composer libraries with licence checks, a music edit at bar lines, a JSON sound design rendered by a deterministic mixer, measured QA (clicks, masking, harshness, sync, loudness) plus earshot listening, a multi-agent critique, mastering, credits and the mux.",
+      "paths": [
+        "C:/Users/nafis.sundara/.agents/skills/real-sound/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-best-practices",
+      "name": "remotion-best-practices",
+      "description": "Router for all Remotion skills",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-best-practices/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-captions",
+      "name": "remotion-captions",
+      "description": "Add and style captions",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-captions/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-create",
+      "name": "remotion-create",
+      "description": "Create a new Remotion video",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-create/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-docs",
+      "name": "remotion-docs",
+      "description": "Search Remotion documentation",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-docs/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-elements",
+      "name": "remotion-elements",
+      "description": "Find and import elements other people have shared",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-elements/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-interactivity",
+      "name": "remotion-interactivity",
+      "description": "Structure markup so it becomes editable in Remotion Studio",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-interactivity/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-license",
+      "name": "remotion-license",
+      "description": "Learn about Remotion's License and buy a Company License",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-license/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-maps",
+      "name": "remotion-maps",
+      "description": "Create map videos",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-maps/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-markup",
+      "name": "remotion-markup",
+      "description": "Best practices for writing Remotion markup",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-markup/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-multimedia",
+      "name": "remotion-multimedia",
+      "description": "Interacting with Mediabunny",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-multimedia/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-render",
+      "name": "remotion-render",
+      "description": "Export as video, audio or still",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-render/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-saas",
+      "name": "remotion-saas",
+      "description": "Build an app with Remotion",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-saas/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-studio",
+      "name": "remotion-studio",
+      "description": "Preview and edit your video",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-studio/SKILL.md"
+      ]
+    },
+    {
+      "id": "remotion-upgrade",
+      "name": "remotion-upgrade",
+      "description": "Upgrade Remotion and skills",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remotion-upgrade/SKILL.md"
+      ]
+    },
+    {
+      "id": "remove-animations",
+      "name": "remove-animations",
+      "description": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/remove-animations/SKILL.md"
+      ]
+    },
+    {
+      "id": "reverse-any-video",
+      "name": "reverse-any-video",
+      "description": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or 「复刻这个视频」「照着这个视频做一个」.",
+      "paths": [
+        "C:/Users/nafis.sundara/.agents/skills/reverse-any-video/SKILL.md"
+      ]
+    },
+    {
+      "id": "review-animations",
+      "name": "review-animations",
+      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/review-animations/SKILL.md"
+      ]
+    },
+    {
+      "id": "style-sampling",
+      "name": "style-sampling",
+      "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风格做一集」. One video to copy is reverse-any-video.",
+      "paths": [
+        "C:/Users/nafis.sundara/.agents/skills/style-sampling/SKILL.md"
+      ]
+    },
+    {
+      "id": "suggest-sfx",
+      "name": "suggest-sfx",
+      "description": "The SFX pass. Analyze a short's beats + narration and propose tasteful sound effects synced to them, drawing from (and growing) a shared, reusable SFX library, then render an SFX-mixed audition preview. Use when the user wants to \"add SFX / sound effects\", \"suggest sfx\", \"score the transitions\", \"sound-design this beat\", generate/source sound effects, build or extend the sfx library/catalog, author or audit a sfx-plan, or mix SFX over a rendered short in this repo. Covers reading beats + word times + brand §7, the library-first flow, generating misses with the ElevenLabs Sound Effects API, the per-video sfx-plan.json, the hard user-audit gate, and mixing with tools/mix_sfx.py (light voice ducking).",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/suggest-sfx/SKILL.md"
+      ]
+    },
+    {
+      "id": "taste-copywriting",
+      "name": "taste-copywriting",
+      "description": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design skill.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/taste-copywriting/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-animation",
+      "name": "threejs-animation",
+      "description": "Keyframe, skeletal and morph-target animation, procedural motion and clip blending, on WebGL or with WebGPU and TSL. Use when animating objects, playing glTF animations, posing bones, driving morph targets, or mixing and crossfading clips.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-animation/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-animation/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-asset-pipeline",
+      "name": "threejs-asset-pipeline",
+      "description": "Shrinking glTF assets for three.js with gltf-transform: inspect, validate and optimize commands, Draco, meshopt and quantization, KTX2, WebP and AVIF textures, the loader setup each output needs, and gltfjsx for React. Use when compressing, optimizing or validating 3D models before loading them.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-asset-pipeline/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-asset-pipeline/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-fundamentals",
+      "name": "threejs-fundamentals",
+      "description": "Three.js scene setup: scenes and fog, cameras, the renderer and tone mapping, the animation loop, object hierarchies, transforms, core math and cleanup, on WebGL or with WebGPU and TSL. Use when creating a scene from scratch, configuring a camera or renderer, handling resize, or arranging objects.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-fundamentals/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-fundamentals/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-geometry",
+      "name": "threejs-geometry",
+      "description": "Creating and shaping three.js geometry: built-in shapes, 3D text, vertex buffers and attributes, merging, instancing, batching, point clouds and lines, on WebGL or with WebGPU and TSL. Use when building 3D shapes or text, custom vertex data, custom meshes, instanced meshes, or point clouds.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-geometry/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-geometry/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-interaction",
+      "name": "threejs-interaction",
+      "description": "Picking with raycasting, camera controls, transform gizmos, drag, hover and box selection for three.js, identical under WebGL and WebGPU. Use when handling mouse, touch or keyboard input, detecting clicks on 3D objects, adding camera controls, or making scene objects interactive.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-interaction/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-interaction/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-lighting",
+      "name": "threejs-lighting",
+      "description": "Light types and physical units, shadow maps, HDR environment lighting, light probes, and lighting performance, on WebGL or with WebGPU and TSL. Use when adding or tuning lights, fixing shadow acne, setting up image-based lighting, or dimming an environment map.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-lighting/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-lighting/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-loaders",
+      "name": "threejs-loaders",
+      "description": "Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR environments, progress, caching, cloning and disposal. Use when loading 3D models, textures or environment maps, or managing loading progress, on WebGL or with WebGPU and TSL.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-loaders/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-loaders/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-materials",
+      "name": "threejs-materials",
+      "description": "Choosing and configuring three.js materials - unlit, diffuse, specular, PBR, toon, point and line materials - shared properties like blending and stencil, environment response, and the WebGPU node-material and TSL equivalents. Use when styling meshes or tuning material behavior.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-materials/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-materials/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-performance",
+      "name": "threejs-performance",
+      "description": "Measuring and optimizing three.js speed: render statistics, memory counters, fewer draw calls via merging, instancing, batching and LOD, fill rate, shadows, CPU work per frame, shader stalls and GPU compute for particles, WebGL or WebGPU with TSL. Use when a scene is slow, janks or exceeds memory.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-performance/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-performance/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-postprocessing",
+      "name": "threejs-postprocessing",
+      "description": "Three.js post-processing: composer pass chains, built-in renderer effects, and the WebGPU/TSL node pipeline — bloom, depth of field, ambient occlusion, custom screen effects. Use when adding visual effects, color grading, blur, glow, or screen-space shaders, on WebGL or with WebGPU and TSL.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-postprocessing/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-postprocessing/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-react-three-fiber",
+      "name": "threejs-react-three-fiber",
+      "description": "Building three.js scenes from React with React Three Fiber and drei: renderer setup, the scene graph as JSX, frame-loop, state and loading hooks, pointer events, and adaptive performance, on WebGL or with WebGPU and TSL. Use when writing React components that render three.js.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-react-three-fiber/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-react-three-fiber/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-shaders",
+      "name": "threejs-shaders",
+      "description": "Custom GLSL vertex and fragment shaders: uniforms, varyings, shader chunks, extending built-in materials, instanced attributes, plus the same effects as node materials with TSL on WebGPU. Use when writing a shader, a custom material or effect, moving vertices in a shader, or porting GLSL to TSL.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-shaders/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-shaders/SKILL.md"
+      ]
+    },
+    {
+      "id": "threejs-textures",
+      "name": "threejs-textures",
+      "description": "Three.js textures: image loading, color spaces, UV channels and transforms, texture types from canvas to HDR and KTX2, render targets, texture memory. Use when working with images on materials, UV coordinates, cubemaps, render targets or texture optimization; on WebGL or with WebGPU and TSL.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/threejs-textures/SKILL.md",
+        "C:/Users/nafis.sundara/.agents/skills/threejs-textures/SKILL.md"
+      ]
+    },
+    {
+      "id": "ui-research",
+      "name": "ui-research",
+      "description": "Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommendation with exact values for this project. Can deliver the result as a handoff prompt for another agent. Use when the user asks to research a component, pattern, flow, or interaction, asks \"how do the best apps do this?\", wants references, prior art, or inspiration before designing, or asks for UI research to hand off. Not for research unrelated to interfaces. For building several versions to compare use prototype; for naming an effect use animation-vocabulary.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/ui-research/SKILL.md"
+      ]
+    },
+    {
+      "id": "video-shotcraft",
+      "name": "video-shotcraft",
+      "description": "Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replacing and aligning sound effects in an existing product video or shot, including candidate-only SFX searches. 用真实页面、镜头卡与 Ink Press 模板制作产品宣传片；用户要求用 video-shotcraft 做视频、复刻模板、制作单镜头，或给已完成的产品片/镜头找音效候选、加音效、换音效、对齐声音时使用。",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/video-shotcraft/SKILL.md"
+      ]
+    },
+    {
+      "id": "vidtsx-2d-generator",
+      "name": "vidtsx-2d-generator",
+      "description": "Generate production-ready 2D TSX video files for VidTSX (Remotion-based) from a shot, scene, or video description. Use whenever the user wants to create or generate a VidTSX video, a 2D TSX shot or scene, an animated clip, title card, or rendered motion graphic — including when they describe a visual animation they want built, or say \"make a shot\", \"build this scene\", \"generate the TSX\", or \"turn this into a video\". Covers the mandatory file structure and composition config, dimension presets (horizontal/vertical/square), six style presets (minimalist, memphis, neo-brutalism, glassmorphism, neon, corporate), and the hard rules that keep renders from crashing, covering frame-based animation only (no useState/useEffect/setTimeout), strictly monotonic interpolate ranges, Easing.bezier not wrapper syntax, and the chroma-js and @remotion/paths import gotchas. Not for 3D/three.js compositions, general React work, or editing video files.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/vidtsx-2d-generator/SKILL.md"
+      ]
+    },
+    {
+      "id": "write-swift",
+      "name": "write-swift",
+      "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing.",
+      "paths": [
+        "C:/Users/nafis.sundara/.gemini/config/skills/write-swift/SKILL.md"
+      ]
+    }
+  ],
+  "scratchRepos": [
+    {
+      "name": "capcut-mcp",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\capcut-mcp",
+      "hasPackageJson": true,
+      "keyDeps": [
+        "@modelcontextprotocol/sdk",
+        "zod",
+        "@types/node",
+        "typescript"
+      ]
+    },
+    {
+      "name": "CLI-Anything",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\CLI-Anything",
+      "hasPackageJson": false,
+      "keyDeps": []
+    },
+    {
+      "name": "Dzaky",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\Dzaky",
+      "hasPackageJson": false,
+      "keyDeps": []
+    },
+    {
+      "name": "hut-irra-2026-remotion",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\hut-irra-2026-remotion",
+      "hasPackageJson": true,
+      "keyDeps": [
+        "remotion",
+        "@remotion/cli",
+        "react",
+        "react-dom",
+        "typescript",
+        "@types/react"
+      ]
+    },
+    {
+      "name": "hut-irra-2026-slideshow",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\hut-irra-2026-slideshow",
+      "hasPackageJson": true,
+      "keyDeps": []
+    },
+    {
+      "name": "irra-mascot-3d",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\irra-mascot-3d",
+      "hasPackageJson": false,
+      "keyDeps": []
+    },
+    {
+      "name": "irra-scene",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\irra-scene",
+      "hasPackageJson": true,
+      "keyDeps": [
+        "@remotion/cli",
+        "@remotion/google-fonts",
+        "react",
+        "react-dom",
+        "remotion",
+        "@types/react",
+        "@types/react-dom",
+        "typescript"
+      ]
+    },
+    {
+      "name": "itama-hut-23",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\itama-hut-23",
+      "hasPackageJson": false,
+      "keyDeps": []
+    },
+    {
+      "name": "remotion-video",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\remotion-video",
+      "hasPackageJson": true,
+      "keyDeps": [
+        "@remotion/cli",
+        "@remotion/zod-types",
+        "@turf/turf",
+        "maplibre-gl",
+        "react",
+        "react-dom",
+        "remotion",
+        "zod"
+      ]
+    },
+    {
+      "name": "rsud-purworejo-reels1",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\rsud-purworejo-reels1",
+      "hasPackageJson": false,
+      "keyDeps": []
+    },
+    {
+      "name": "rsud-purworejo-reels2",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\rsud-purworejo-reels2",
+      "hasPackageJson": false,
+      "keyDeps": []
+    },
+    {
+      "name": "soksi-pengukuhan-2026",
+      "path": "C:\\Users\\nafis.sundara\\.gemini\\antigravity\\scratch\\soksi-pengukuhan-2026",
+      "hasPackageJson": true,
+      "keyDeps": [
+        "@remotion/cli",
+        "react",
+        "react-dom",
+        "remotion",
+        "@types/react",
+        "typescript"
+      ]
+    }
+  ]
+}
